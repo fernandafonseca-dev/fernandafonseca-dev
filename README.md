@@ -86,6 +86,7 @@
 ## 📚 Education and certificates
 
 - 🎓 **Multiplatform Software Development** · FATEC Jacareí, in progress
+- 🏅 **Front-End Developer** (professional qualification, 640 hours) · FATEC Jacareí
 - 🔀 **Basic Git** · CURSA
 - 💻 **IT Essentials** · Cisco Networking Academy
 - 🔄 **Introduction to Agile Methodologies** · Venturus
