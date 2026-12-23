@@ -1,13 +1,13 @@
 <p align="center">
-  <img src="banner.svg" width="100%" alt="Fernanda Fonseca, Software Development">
+  <img src="banner-github-roxo.png" width="100%" alt="Fernanda Fonseca, Full Stack Developer">
 </p>
 
 <div align="center">
 
-<a href="https://fatec-jacarei-dsm-portfolio.github.io/ra2581392613004/"><img src="https://img.shields.io/badge/Portfolio-8B3FE0?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
-<a href="https://github.com/fernandafonseca-dev"><img src="https://img.shields.io/badge/GitHub-12101C?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-<a href="https://www.linkedin.com/in/fernanda-fonseca-37b9893b6/"><img src="https://img.shields.io/badge/LinkedIn-8B3FE0?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="mailto:fernandafonseca.fatec@gmail.com"><img src="https://img.shields.io/badge/Email-12101C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="https://fatec-jacarei-dsm-portfolio.github.io/ra2581392613004/"><img src="https://img.shields.io/badge/Portfolio-4B2270?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+<a href="https://github.com/fernandafonseca-dev"><img src="https://img.shields.io/badge/GitHub-1F0F31?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+<a href="https://www.linkedin.com/in/fernanda-fonseca-37b9893b6/"><img src="https://img.shields.io/badge/LinkedIn-4B2270?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="mailto:fernandafonseca.fatec@gmail.com"><img src="https://img.shields.io/badge/Email-1F0F31?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 
 </div>
 
