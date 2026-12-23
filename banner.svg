@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Fernanda Fonseca, Software Development">
+<style>
+text{font-family:'Segoe UI',Helvetica,Arial,sans-serif;text-anchor:middle}
+.w1{animation:w 9s ease-in-out infinite alternate}.w2{animation:w 13s ease-in-out infinite alternate-reverse}
+@keyframes w{from{transform:translateX(-150px)}to{transform:translateX(0)}}
+@media (prefers-reduced-motion:reduce){.w1,.w2{animation:none}}
+</style>
+<defs><linearGradient id="g"><stop offset="0" stop-color="#07080d"/><stop offset=".55" stop-color="#1d0f33"/><stop offset="1" stop-color="#7a2fd0"/></linearGradient>
+<clipPath id="c"><rect width="1200" height="300" rx="16"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="1200" height="300" fill="url(#g)"/>
+<path class="w1" d="M0 250C220 205 420 290 680 245S1120 215 1350 255V300H0z" fill="#b266ff" fill-opacity=".35"/>
+<path class="w2" d="M0 268C260 300 480 232 760 268S1180 290 1350 250V300H0z" fill="#b266ff" fill-opacity=".55"/>
+<text x="600" y="132" font-size="72" font-weight="800" letter-spacing="-1.5" fill="#fff">Fernanda Fonseca</text>
+<text x="600" y="188" font-size="30" font-weight="600" fill="#dcbcff">Software Development</text></g>
+</svg>
