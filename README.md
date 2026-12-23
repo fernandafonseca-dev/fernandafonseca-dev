@@ -36,13 +36,13 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://doceriaana.netlify.app/"><img src="https://raw.githubusercontent.com/fernandafonseca-dev/doceria-encanto/main/home.jpg" width="100%" alt="Doceria Encanto home page"></a>
+      <a href="https://doceriaana.netlify.app/"><img src="https://raw.githubusercontent.com/fernandafonseca-dev/doceria-encanto/main/docs/home.jpg" width="100%" alt="Doceria Encanto home page"></a>
       <h3>🍰 <a href="https://github.com/fernandafonseca-dev/doceria-encanto">Doceria Encanto</a></h3>
       <p>Website for an artisan confectionery, with a dessert cup that fills up on scroll and WhatsApp ordering. <a href="https://doceriaana.netlify.app/">See it live</a></p>
       <p><code>HTML5</code> <code>CSS3</code> <code>JavaScript</code> <code>Three.js</code></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://orcacar-previa.netlify.app/"><img src="https://raw.githubusercontent.com/fernandafonseca-dev/orcacar/main/home.jpg" width="100%" alt="OrçaCar home page"></a>
+      <a href="https://orcacar-previa.netlify.app/"><img src="https://raw.githubusercontent.com/fernandafonseca-dev/orcacar/main/docs/home.jpg" width="100%" alt="OrçaCar home page"></a>
       <h3>🚗 <a href="https://github.com/fernandafonseca-dev/orcacar">OrçaCar</a></h3>
       <p>Website for an auto repair shop, with a 3D car, part quotes and appointments. <a href="https://orcacar-previa.netlify.app/">See the preview</a></p>
       <p><code>React</code> <code>Next.js</code> <code>Three.js</code></p>
