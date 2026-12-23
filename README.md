@@ -11,7 +11,7 @@
 
 </div>
 
-## 💜 What I can do
+## 💻 What I can do
 
 - 🖥️ **Websites and landing pages:** responsive pages that work on desktop and mobile
 - 🎨 **Interface design:** screens and prototypes in Figma, then turned into code
@@ -93,6 +93,6 @@
 
 <div align="center">
 
-**Have a project in mind? Let's talk! 💜**
+**Have a project in mind? Let's talk!**
 
 </div>
