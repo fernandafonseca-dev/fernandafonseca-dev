@@ -31,7 +31,7 @@
 | 🔧 **Tools** | Git · GitHub · Docker · Figma · Jupyter Notebook | <img src="https://skillicons.dev/icons?i=git,github,docker,figma" height="36" alt=""> |
 | 📋 **Methodology** | Scrum | |
 
-## 🌐 Websites for businesses
+## 🚀 Featured projects
 
 <table>
   <tr>
@@ -48,11 +48,6 @@
       <p><code>React</code> <code>Next.js</code> <code>Three.js</code></p>
     </td>
   </tr>
-</table>
-
-## 🚀 Projects
-
-<table>
   <tr>
     <td width="50%" valign="top">
       <h3>🌱 <a href="https://github.com/greenstackfatec-tech/greener">GreenER</a></h3>
@@ -67,21 +62,9 @@
       <p><code>HTML5</code> <code>CSS3</code> <code>JavaScript</code> <code>Node.js</code> <code>PostgreSQL</code></p>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎲 <a href="https://github.com/fernandafonseca-dev/consultor-resultados-mega-sena">Mega-Sena Results</a></h3>
-      <p>Looks up lottery draws from the official CAIXA data.</p>
-      <p><b>What I did:</b> the whole project, including the data import into PostgreSQL</p>
-      <p><code>JavaScript</code> <code>Node.js</code> <code>Express</code> <code>PostgreSQL</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎓 <a href="https://github.com/fernandafonseca-dev/site-dsm-fatec">DSM FATEC Website</a></h3>
-      <p>Presents the DSM degree program. <a href="https://site-dsm-fatec.onrender.com/">See it live</a></p>
-      <p><b>What I did:</b> home page, login and sign-up screens</p>
-      <p><code>HTML5</code> <code>CSS3</code> <code>JavaScript</code> <code>Node.js</code></p>
-    </td>
-  </tr>
 </table>
+
+📂 **More projects:** see my [portfolio](https://fatec-jacarei-dsm-portfolio.github.io/ra2581392613004/#projetos) and [repositories](https://github.com/fernandafonseca-dev?tab=repositories).
 
 ## 📚 Education and certificates
 
